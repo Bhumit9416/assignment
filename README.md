@@ -340,3 +340,7 @@ For issues or questions:
 3. Verify all containers are running: `docker ps`
 4. Test API health: `curl http://localhost:8000/health`
 5. Review API docs: http://localhost:8000/docs
+
+
+<!-- https://github.com/Bhumit9416/assignment -->
+<!-- https://hub.docker.com/r/bhumit94/inventory-backend -->
