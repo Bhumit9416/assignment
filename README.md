@@ -109,7 +109,7 @@ All services auto-start with `docker compose up --build`:
 ```bash
 cd backend
 pip install -r requirements.txt
-export DATABASE_URL="postgresql://inventory_user:Bhumit123@localhost:5432/inventory_db"
+export DATABASE_URL="postgresql://inventory_user:your_secure_password_here@localhost:5432/inventory_db"
 uvicorn main:app --reload --port 8000
 ```
 
@@ -131,10 +131,10 @@ All configuration is stored in `.env` file:
 # Database
 POSTGRES_DB=inventory_db
 POSTGRES_USER=inventory_user
-POSTGRES_PASSWORD=Bhumit123
+POSTGRES_PASSWORD=your_secure_password_here
 
 # Backend
-DATABASE_URL=postgresql://inventory_user:Bhumit123@db:5432/inventory_db
+DATABASE_URL=postgresql://inventory_user:your_secure_password_here@db:5432/inventory_db
 
 # Frontend
 REACT_APP_API_URL=http://localhost:8000
@@ -170,12 +170,6 @@ curl http://localhost:8000/dashboard/stats
 - Navigate through Dashboard, Products, Customers, Orders pages
 - Test CRUD operations
 
-### 3. Database Connection
-```bash
-# Connect to PostgreSQL
-psql -h localhost -U inventory_user -d inventory_db
-# Password: Bhumit123
-```
 
 ---
 
@@ -282,19 +276,6 @@ assignment/
 └── README.md                  # This file
 ```
 
----
-
-## Environment Variables
-
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `POSTGRES_DB` | Database name | `inventory_db` |
-| `POSTGRES_USER` | Database user | `inventory_user` |
-| `POSTGRES_PASSWORD` | Database password | `Bhumit123` |
-| `DATABASE_URL` | Full DB connection string | `postgresql://inventory_user:Bhumit123@db:5432/inventory_db` |
-| `REACT_APP_API_URL` | Backend API URL for frontend | `http://localhost:8000` |
-
----
 
 ## Troubleshooting
 
