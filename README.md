@@ -74,9 +74,9 @@ docker compose up --build
 ```
 Host: localhost
 Port: 5432
-Database: inventory_db
-Username: inventory_user
-Password: Bhumit123
+POSTGRES_DB=inventory_db
+POSTGRES_USER=inventory_user
+POSTGRES_PASSWORD=your_secure_password_here
 ```
 
 ### Backend API
